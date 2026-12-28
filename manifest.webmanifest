@@ -1,0 +1,17 @@
+{
+  "name": "Gastos de mi tarjeta CMR",
+  "short_name": "Mi CMR",
+  "description": "Anota tus compras y mira cuánto pagarás en cada recibo.",
+  "lang": "es-PE",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f3d4a",
+  "theme_color": "#0f3d4a",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
